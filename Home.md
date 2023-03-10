@@ -14,13 +14,15 @@
 <img width="1028" alt="image" src="https://user-images.githubusercontent.com/119389600/223952172-3c1b8224-08ce-472d-97d6-899f394f3ed6.png">
 
 # ❤️‍🔥 운영 방침 
+
 - 모든 프로젝트 관리는 ``Github`` 를 통해 관리
+  * Issue 등록 - 백로그 등록 - Pull Request - 코드리뷰 - merge
 - 평일 오전 9시 아침 스크럼 진행
   * 약 15분간 진행
   * 어제 한 일 회고
   * 오늘 해야할 일 
 - 평일 오후 9시 회고
 - 매주 월,목 코드 리뷰 진행 
-- [Github-flow 전략](https://general-storm-280.notion.site/Git-branch-flow-54b412748f9743ccba389ab4575c5374) 
-
+- 모든 회의 기록은 ``wiki``에 기록
+- 협업을 위해 정한 [컨벤션](https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/Convention) 에 따라 진행
 
