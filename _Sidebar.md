@@ -12,17 +12,13 @@
 </ul>
 <h1>📔 오전 스크럼</h1>
 <ul>
-<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-03'>2023-03-03</a></li>
-<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-07'>2023-03-07</a></li>
-<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-08'>2023-03-08</a></li>
-<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-09'>2023-03-09</a></li>
-<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-10'>2023-03-10</a></li>
+<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-03-morning'>2023-03-03</a></li>
+<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-07-morning'>2023-03-07</a></li>
+<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-08-morning'>2023-03-08</a></li>
+<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-09-morning'>2023-03-09</a></li>
+<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-10-morning'>2023-03-10</a></li>
 </ul>
 <h1>📔 오후 스크럼</h1>
 <ul>
-<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-03'>2023-03-03</a></li>
-<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-07'>2023-03-07</a></li>
-<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-08'>2023-03-08</a></li>
-<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-09'>2023-03-09</a></li>
-<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-10'>2023-03-10</a></li>
+<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-13-evening'>2023-03-13</a></li>
 </ul>
