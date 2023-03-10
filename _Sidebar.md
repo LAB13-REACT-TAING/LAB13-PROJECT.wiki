@@ -3,6 +3,7 @@
 <li><a href=''>📄 설명서</a></li>
 <li><a href=''>🛠️ 기술스택</a></li>
 <li><a href=''>✨ 컨벤션</a></li>
+<li><a href=''>🚩 깃 브랜치 전략</a></li>
 </ul>
 <h1>📓 주간 회고</h1>
 <ul>
