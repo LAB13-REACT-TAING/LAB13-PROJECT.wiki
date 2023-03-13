@@ -5,12 +5,6 @@
 <li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/Convention'>✨ 컨벤션</a></li>
 <li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/Git-branch-flow'>🚩 깃 브랜치 전략</a></li>
 </ul>
-<h1>📓 주간 회고</h1>
-<ul>
-<li><a href=''>1주차 회고</a></li>
-<li><a href=''>2주차 회고</a></li>
-<li><a href=''>3주차 회고</a></li>
-</ul>
 <h1>📔 오전 스크럼</h1>
 <ul>
 <li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-03-morning'>2023-03-03</a></li>
@@ -19,7 +13,7 @@
 <li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-09-morning'>2023-03-09</a></li>
 <li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-10-morning'>2023-03-10</a></li>
 </ul>
-<h1>📔 오후 스크럼</h1>
+<h1>📓 하루 회고</h1>
 <ul>
 <li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-10-evening'>2023-03-10</a></li>
 <li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-13-evening'>2023-03-13</a></li>
