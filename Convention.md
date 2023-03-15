@@ -221,7 +221,7 @@ Resolves : #38 // resolves 를 사용하면 issue 가 자동으로 닫힘
 ```
 
 ## 깃모지 사용
-![image](https://user-images.githubusercontent.com/119389600/224609281-f318bc1d-8209-4ac4-ac77-6696551bdd20.png)
+![image](https://user-images.githubusercontent.com/119389600/225249093-04484e5b-f339-44b9-ba13-7f02ef8a3def.png)
 
 ### 필요한 extention 
 https://marketplace.visualstudio.com/items?itemName=seatonjiang.gitmoji-vscode
