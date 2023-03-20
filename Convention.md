@@ -88,6 +88,27 @@ https://github.com/ParkSB/javascript-style-guide
 
 
 </details>
+
+<details>
+<summary><h1>Folder 컨벤션</h1></summary>
+
+## 폴더 컨벤션 정의
+### 1. Atomic Design방법론을 기반으로 components 폴더와 pages의 폴더 구조를 1:1 매핑한다.
+### 2. 공통으로 사용 되는 component의 경우는 components/common 폴더에서 관리한다.
+
+## 폴더 구조
+```jsx
+@store : recoil을 사용하여 전역 상태 관리하는 폴더
+assets : 폰트, 이미지, 동영상, json 등 프로젝트의 정적자산들을 관리하는 폴더
+components : 컴포넌트를 관리하는 폴더
+hooks : 커스텀 훅들을 관리하는 폴더
+pages : 페이지를 관리하는 폴더
+utils : API를 관리하는 폴더(axios, firebase 등)
+```
+### 예시 이미지
+![image](https://user-images.githubusercontent.com/119389600/224609579-5d5fb2a5-8ead-4ef9-bc2b-93061c73e663.png)
+
+</details>
 <details>
 <summary><h1>Coding 컨벤션</h1></summary>
 
@@ -229,22 +250,23 @@ https://marketplace.visualstudio.com/items?itemName=seatonjiang.gitmoji-vscode
 </details>
 
 <details>
-<summary><h1>Folder 컨벤션</h1></summary>
+<summary><h1>코드리뷰 컨벤션</h1></summary>
 
-## 폴더 컨벤션 정의
-### 1. Atomic Design방법론을 기반으로 components 폴더와 pages의 폴더 구조를 1:1 매핑한다.
-### 2. 공통으로 사용 되는 component의 경우는 components/common 폴더에서 관리한다.
-
-## 폴더 구조
-```jsx
-@store : recoil을 사용하여 전역 상태 관리하는 폴더
-assets : 폰트, 이미지, 동영상, json 등 프로젝트의 정적자산들을 관리하는 폴더
-components : 컴포넌트를 관리하는 폴더
-hooks : 커스텀 훅들을 관리하는 폴더
-pages : 페이지를 관리하는 폴더
-utils : API를 관리하는 폴더(axios, firebase 등)
+## 
+```js
+1. 14:00 : ~까지 PR 올리기
+2. 14:00 ~ 18:00 : 자유롭게 코드 리뷰
+	2-1. 다른 사람의 PR에 무조건 1개 이상의 리뷰 작성하기
+	2-2. [Finish your review]을 통해 코멘트 작성 및 
+				Approve 또는 Request changes 선택 후 리뷰 마무리
+	2-3. 본인 제외 4개의 Approve을 받으면 merge 가능
+3. 18:00 ~ 23:59 : Approve가 가능한 PR을 각자 merge 하기
+	3-1. merge 방식은 3가지 중에 Rebase and merge 사용
 ```
-### 예시 이미지
-![image](https://user-images.githubusercontent.com/119389600/224609579-5d5fb2a5-8ead-4ef9-bc2b-93061c73e663.png)
+
+## 참고영상
+[코드 리뷰 참고 영상](https://www.youtube.com/watch?v=9FZaYz0s8s4&t=336s)
+
 
 </details>
+
