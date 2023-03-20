@@ -253,7 +253,7 @@ https://marketplace.visualstudio.com/items?itemName=seatonjiang.gitmoji-vscode
 <summary><h1>코드리뷰 컨벤션</h1></summary>
 
 ## 
-```js
+```jsx
 1. 14:00 : ~까지 PR 올리기
 2. 14:00 ~ 18:00 : 자유롭게 코드 리뷰
 	2-1. 다른 사람의 PR에 무조건 1개 이상의 리뷰 작성하기
@@ -262,7 +262,13 @@ https://marketplace.visualstudio.com/items?itemName=seatonjiang.gitmoji-vscode
 	2-3. 본인 제외 4개의 Approve을 받으면 merge 가능
 3. 18:00 ~ 23:59 : Approve가 가능한 PR을 각자 merge 하기
 	3-1. merge 방식은 3가지 중에 Rebase and merge 사용
+
+upstream : 공동 레파지토리
+origin : 개인 레파지토리
+
+git push --set-upstream origin [브랜치명]
 ```
+
 
 ## 참고영상
 [코드 리뷰 참고 영상](https://www.youtube.com/watch?v=9FZaYz0s8s4&t=336s)
