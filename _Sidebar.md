@@ -32,7 +32,5 @@
 <li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-16-evening'>2023-03-16</a></li>
 <li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-20-evening'>2023-03-20</a></li>
 <li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-21-evening'>2023-03-21</a></li>
-<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-22-evening'>2023-03-22</a></li>
-<li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-23-evening'>2023-03-23</a></li>
 <li><a href='https://github.com/LAB13-REACT-TAING/LAB13-PROJECT/wiki/2023-03-24-evening'>2023-03-24</a></li>
 </ul>
